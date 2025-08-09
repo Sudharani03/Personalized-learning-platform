@@ -1,0 +1,18 @@
+fastapi
+uvicorn
+passlib[bcrypt]
+python-multipart
+pydantic
+pydantic[email]
+bcrypt
+groq
+googlesearch-python
+pycountry
+# If you use agents via agno or similar, include:
+agno
+# If you use OpenAI or other LLMs with your agent, include:
+openai
+# If you use CSV handling and want pandas (optional, but not strictly required for csv.DictReader):
+pandas
+# For CORS support (already in FastAPI, but explicit if needed):
+starlette
